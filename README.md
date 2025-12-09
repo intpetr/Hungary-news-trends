@@ -1,4 +1,4 @@
-# Regional News Topic Analyzer (Hungary) Application - README
+# Regional News Topic Analyzer for Hungary
 
 This web application interactively displays the topics and analysis of regional, country level news feeds for Hungarian counties on a day-by-day basis.
 
